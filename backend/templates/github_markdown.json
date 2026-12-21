@@ -1,0 +1,17 @@
+{
+  "id": "github_markdown",
+  "name": "GitHub Issues (Markdown)",
+  "format": "markdown",
+  "description": "Developer-ready Markdown bug report with reproduction steps, expected/actual diff, and redacted trace excerpt.",
+  "sections": [
+    "Summary",
+    "Environment",
+    "Steps to Reproduce",
+    "Expected Behavior",
+    "Actual Behavior",
+    "Evidence & Logs"
+  ],
+  "custom_redaction_terms": [],
+  "severity_scale": ["Critical", "High", "Medium", "Low"],
+  "llm_instructions": "Use concise GitHub-flavored Markdown style. Keep reproduction steps deterministic and tie claims directly to trace/log/network evidence."
+}

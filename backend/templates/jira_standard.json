@@ -1,0 +1,16 @@
+{
+  "id": "jira_standard",
+  "name": "Jira Standard Bug",
+  "format": "jira_wiki",
+  "description": "Structured Jira defect template with severity, environment matrix, reproduction steps, and QA impact notes.",
+  "sections": [
+    "Defect Summary",
+    "Environment",
+    "Steps to Reproduce",
+    "Expected vs. Actual",
+    "Attachments & Redacted Trace"
+  ],
+  "custom_redaction_terms": [],
+  "severity_scale": ["Blocker", "Critical", "Major", "Minor"],
+  "llm_instructions": "Write in clear QA-to-engineering Jira format. Highlight affected component or endpoint."
+}

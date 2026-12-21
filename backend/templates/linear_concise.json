@@ -1,0 +1,15 @@
+{
+  "id": "linear_concise",
+  "name": "Linear Concise (Markdown)",
+  "format": "markdown",
+  "description": "High-signal, minimal Markdown bug report tailored for fast product engineering teams.",
+  "sections": [
+    "Summary",
+    "Steps to Reproduce",
+    "Actual Behavior",
+    "Evidence & Logs"
+  ],
+  "custom_redaction_terms": [],
+  "severity_scale": ["Urgent", "High", "Medium", "Low"],
+  "llm_instructions": "Be brief and high-signal. Focus on exact failing request/UI state and minimal deterministic reproduction steps."
+}

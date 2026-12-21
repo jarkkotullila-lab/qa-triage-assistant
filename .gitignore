@@ -1,0 +1,34 @@
+# Python
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+
+# Temporary setup scripts
+setup-*.ps1
+restore-*.ps1
+upgrade-*.ps1
+step*.ps1
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Do not accidentally commit client test artifacts
+*.trace.zip
+output.xml
+log.html
+report.html
